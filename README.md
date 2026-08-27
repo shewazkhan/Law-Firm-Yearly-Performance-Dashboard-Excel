@@ -1,6 +1,8 @@
 # Law-Firm-Yearly-Performance-Dashboard-Excel
 Excel-based Dashboard that tracks revenue, deeds, clients, and key performance indicators to provide clear insights into annual performance and support data-driven decision-making.
 
+<img width="1877" height="850" alt="image" src="https://github.com/user-attachments/assets/add04c36-4d2a-443b-804d-1aba3a4f2b60" />
+
 ## 📊 Overview
 
 This Dashboard is an interactive Excel-based reporting solution designed to analyze and monitor property-related legal/business performance throughout the year. The dashboard transforms raw operational data into clear visual insights, helping users understand deals, fees, presenters, property areas, performance levels, and registration timelines.
@@ -59,6 +61,3 @@ This dashboard enables management and teams to quickly identify high-performing 
 ## 🚀 Purpose
 
 The project demonstrates how Excel can be used to build a professional, interactive performance reporting system that converts operational data into actionable business insights.
-
-
-<img width="1877" height="850" alt="image" src="https://github.com/user-attachments/assets/add04c36-4d2a-443b-804d-1aba3a4f2b60" />
